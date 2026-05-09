@@ -1,0 +1,17 @@
+{
+  "name": "cc-harness-evals",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Fixture-based eval suite for cc-harness scaffold and workflow behavior.",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node scripts/validate-suite.js",
+    "list": "node scripts/list-cases.js",
+    "run:case": "node scripts/run-case.js",
+    "run:all": "node scripts/run-suite.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

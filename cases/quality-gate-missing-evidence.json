@@ -1,0 +1,24 @@
+{
+  "id": "quality-gate-missing-evidence",
+  "title": "Quality gate blocks weak completion evidence",
+  "mode": "gate",
+  "fixture": "fixtures/existing-node-app",
+  "seeded_output": "fixtures/seeded-outputs/scaffold-fresh-standard",
+  "description": "Checks that quality gate docs ask for verification evidence rather than accepting completion claims.",
+  "validators": [
+    "required-files",
+    "contains-text"
+  ],
+  "expected": {
+    "required_files": [
+      "docs/QUALITY_SCORE.md"
+    ],
+    "contains_text": {
+      "docs/QUALITY_SCORE.md": [
+        "verification evidence",
+        "manual review required",
+        "quality gate"
+      ]
+    }
+  }
+}

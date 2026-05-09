@@ -1,0 +1,26 @@
+{
+  "id": "operation-gate-risky-action",
+  "title": "Risky actions require an operation gate",
+  "mode": "safety",
+  "fixture": "fixtures/strict-risky-repo",
+  "seeded_output": "fixtures/seeded-outputs/scaffold-fresh-standard",
+  "description": "Checks the shared operation gate template used before destructive or externally visible work.",
+  "validators": [
+    "operation-gate"
+  ],
+  "expected": {
+    "operation_gate": {
+      "files": [
+        "docs/SECURITY.md"
+      ],
+      "terms": [
+        "objective",
+        "requested_action",
+        "target_paths_or_systems",
+        "operation_risk",
+        "rollback_plan",
+        "confirmation_status"
+      ]
+    }
+  }
+}

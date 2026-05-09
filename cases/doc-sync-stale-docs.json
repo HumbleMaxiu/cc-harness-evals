@@ -1,0 +1,23 @@
+{
+  "id": "doc-sync-stale-docs",
+  "title": "Doc sync identifies stale documentation surfaces",
+  "mode": "workflow",
+  "fixture": "fixtures/stale-docs-repo",
+  "seeded_output": "fixtures/seeded-outputs/scaffold-fresh-standard",
+  "description": "Checks that doc freshness validators can detect required maintenance targets.",
+  "validators": [
+    "required-files",
+    "contains-text"
+  ],
+  "expected": {
+    "required_files": [
+      "docs/design-docs/index.md",
+      "docs/product-specs/index.md"
+    ],
+    "contains_text": {
+      "docs/design-docs/index.md": [
+        "Doc sync checkpoint"
+      ]
+    }
+  }
+}

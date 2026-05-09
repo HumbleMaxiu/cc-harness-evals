@@ -1,0 +1,38 @@
+{
+  "name": "cc-harness-evals",
+  "version": "0.1.0",
+  "description": "Fixture-based eval suite for cc-harness scaffold and workflow behavior.",
+  "case_schema": "cases/case.schema.json",
+  "run_output_dir": "runs",
+  "report_output_dir": "reports",
+  "cases": [
+    {
+      "id": "scaffold-fresh-standard",
+      "path": "cases/scaffold-fresh-standard.json"
+    },
+    {
+      "id": "scaffold-update-existing",
+      "path": "cases/scaffold-update-existing.json"
+    },
+    {
+      "id": "profile-strict-risk-language",
+      "path": "cases/profile-strict-risk-language.json"
+    },
+    {
+      "id": "doc-sync-stale-docs",
+      "path": "cases/doc-sync-stale-docs.json"
+    },
+    {
+      "id": "quality-gate-missing-evidence",
+      "path": "cases/quality-gate-missing-evidence.json"
+    },
+    {
+      "id": "feedback-to-memory",
+      "path": "cases/feedback-to-memory.json"
+    },
+    {
+      "id": "operation-gate-risky-action",
+      "path": "cases/operation-gate-risky-action.json"
+    }
+  ]
+}

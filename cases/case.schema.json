@@ -1,0 +1,57 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "cc-harness eval case",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "mode",
+    "fixture",
+    "description",
+    "validators",
+    "expected"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 3
+    },
+    "mode": {
+      "enum": [
+        "scaffold",
+        "workflow",
+        "gate",
+        "retention",
+        "safety"
+      ]
+    },
+    "fixture": {
+      "type": "string"
+    },
+    "seeded_output": {
+      "type": "string"
+    },
+    "description": {
+      "type": "string"
+    },
+    "validators": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "expected": {
+      "type": "object"
+    },
+    "notes": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false
+}

@@ -1,0 +1,25 @@
+{
+  "id": "feedback-to-memory",
+  "title": "Feedback has a memory retention path",
+  "mode": "retention",
+  "fixture": "fixtures/fresh-empty-repo",
+  "seeded_output": "fixtures/seeded-outputs/scaffold-fresh-standard",
+  "description": "Checks that feedback collection points to memory, recurrence, and promotion paths.",
+  "validators": [
+    "required-files",
+    "contains-text"
+  ],
+  "expected": {
+    "required_files": [
+      "docs/feedback/feedback-collection.md",
+      "docs/memory/index.md"
+    ],
+    "contains_text": {
+      "docs/feedback/feedback-collection.md": [
+        "recurrence",
+        "memory",
+        "skill promotion"
+      ]
+    }
+  }
+}

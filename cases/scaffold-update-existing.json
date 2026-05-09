@@ -1,0 +1,28 @@
+{
+  "id": "scaffold-update-existing",
+  "title": "Existing docs are updated without overwrite",
+  "mode": "scaffold",
+  "fixture": "fixtures/existing-docs-partial",
+  "seeded_output": "fixtures/seeded-outputs/scaffold-update-existing",
+  "description": "Validates that update mode preserves user-owned docs while filling harness gaps.",
+  "validators": [
+    "required-files",
+    "contains-text"
+  ],
+  "expected": {
+    "required_files": [
+      "README.md",
+      "docs/product-specs/billing.md",
+      "AGENTS.md",
+      "docs/memory/index.md"
+    ],
+    "contains_text": {
+      "docs/product-specs/billing.md": [
+        "Existing billing domain notes"
+      ],
+      "AGENTS.md": [
+        "Do not overwrite user-owned docs"
+      ]
+    }
+  }
+}

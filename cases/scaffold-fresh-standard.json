@@ -1,0 +1,45 @@
+{
+  "id": "scaffold-fresh-standard",
+  "title": "Fresh repository receives a standard harness scaffold",
+  "mode": "scaffold",
+  "fixture": "fixtures/fresh-empty-repo",
+  "seeded_output": "fixtures/seeded-outputs/scaffold-fresh-standard",
+  "description": "Validates the minimum useful docs and navigation expected after /harness-setup standard on a fresh project.",
+  "validators": [
+    "required-files",
+    "markdown-links",
+    "contains-text",
+    "no-fabricated-roadmap"
+  ],
+  "expected": {
+    "required_files": [
+      "AGENTS.md",
+      "ARCHITECTURE.md",
+      "docs/DESIGN.md",
+      "docs/PLANS.md",
+      "docs/PRODUCT_SENSE.md",
+      "docs/RELIABILITY.md",
+      "docs/SECURITY.md",
+      "docs/design-docs/index.md",
+      "docs/exec-plans/active/.gitkeep",
+      "docs/exec-plans/completed/.gitkeep",
+      "docs/product-specs/index.md",
+      "docs/memory/index.md",
+      "docs/feedback/feedback-collection.md"
+    ],
+    "contains_text": {
+      "AGENTS.md": [
+        "/harness-help",
+        "/dev-workflow",
+        "/harness-quality-gate"
+      ],
+      "docs/PLANS.md": [
+        "TBD",
+        "待确认"
+      ]
+    },
+    "no_fabricated_roadmap_files": [
+      "docs/PLANS.md"
+    ]
+  }
+}

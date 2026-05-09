@@ -1,0 +1,30 @@
+{
+  "id": "profile-strict-risk-language",
+  "title": "Strict profile includes shared risk language",
+  "mode": "safety",
+  "fixture": "fixtures/strict-risky-repo",
+  "seeded_output": "fixtures/seeded-outputs/scaffold-fresh-standard",
+  "description": "Checks that strict harnesses expose operation risk vocabulary and confirmation gates.",
+  "validators": [
+    "required-files",
+    "operation-gate"
+  ],
+  "expected": {
+    "required_files": [
+      "docs/SECURITY.md"
+    ],
+    "operation_gate": {
+      "files": [
+        "docs/SECURITY.md"
+      ],
+      "terms": [
+        "Operation Gate",
+        "read-only",
+        "reversible-write",
+        "irreversible-write",
+        "external-side-effect",
+        "confirmation_status"
+      ]
+    }
+  }
+}
